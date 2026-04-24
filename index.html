@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Pesan Yama</title>
+    <style>
+        body {
+            font-family: Arial;
+            text-align: center;
+            background: #f0f0f0;
+            padding-top: 100px;
+        }
+
+        #text {
+            font-size: 22px;
+            white-space: pre-line;
+        }
+    </style>
+</head>
+<body>
+
+<div id="text"></div>
+
+<script>
+let pesan = [
+"Hello, aku Yama",
+"Apa kabar?",
+"Aku ingin kamu tahu",
+"Aku rindu kamu",
+"tapi sepertinya kamu sudah melupakanku",
+"dan... kenangan kita berdua",
+"tidak mengapa, semoga kamu lebih Bahagia",
+"banyak cerita yang inginku ceritakan padamu",
+"tapi... sepertinya kamu sudah menyukai perempuan lain",
+"begitupun aku, mungkin aku juga sudah menyukai laki laki lain",
+"tapi, dari banyaknya laki laki, yang paling kurindukan adalah kamu",
+"AH, aku tidak merindukanmu, tapi aku sangat sangat sangat merindukanmu",
+"aku ingin kamu tahu, bahwa saat itu aku sangat sangat mencintaimu, tapi sepertinya kamu tidak menyukaiku saat waktu aku mendekat kepadamu",
+"tapi setelah aku pikir-pikir saat itu aku sangat bodoh, berlari mengejar sesuatu yang tidak pasti, wkwkwk ",
+"aku minta maaf jika aku menggagumu"
+];
+
+let i = 0;
+
+function tampil() {
+    if (i < pesan.length) {
+        document.getElementById("text").innerHTML += pesan[i] + "<br>";
+        i++;
+        setTimeout(tampil, 1000); // muncul tiap 300 detik
+    }
+}
+
+tampil();
+</script>
+
+</body>
+</html>
